@@ -21,8 +21,7 @@ Perancangan antarmuka pengguna (*User Interface*) dan pengalaman pengguna (*User
 * **Asisten Virtual Pengunjung (`Ask AI`):**
   * Tombol akses cepat **Ask AI** pada halaman minirama yang terhubung ke antarmuka percakapan (*AI Chat*) untuk menjawab pertanyaan pengunjung seputar koleksi museum secara interaktif.
 
-## Pratinjau Seluruh Layar (UI Preview)
-![Pratinjau Desain Aplikasi Museum Benteng Vredeburg](preview-desain.jpg)
+![Pratinjau Desain Aplikasi Museum Benteng Vredeburg](preview-desain.png)
 
 ## Tools yang Digunakan
 * **UI/UX Design & Interactive Prototyping:** Figma
